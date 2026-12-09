@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Space Gray Laptop illustration">
+  <rect width="160" height="120" rx="14" fill="#eef2ff"/>
+  <rect x="28" y="22" width="104" height="64" rx="6" fill="#334155" stroke="#1e293b" stroke-width="2"/>
+  <rect x="34" y="28" width="92" height="52" rx="3" fill="#64748b"/>
+  <circle cx="80" cy="25" r="2" fill="#3b82f6"/>
+  <polygon points="104,40 110,50 98,50" fill="#f59e0b"/>
+  <path d="M18 88h124l-8 10H26z" fill="#475569"/>
+</svg>

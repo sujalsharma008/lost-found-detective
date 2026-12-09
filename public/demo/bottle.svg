@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Navy Insulated Water Bottle illustration">
+  <rect width="160" height="120" rx="14" fill="#eff6ff"/>
+  <rect x="64" y="16" width="32" height="12" rx="3" fill="#0f172a"/>
+  <rect x="60" y="28" width="40" height="74" rx="10" fill="#1e3a8a"/>
+  <circle cx="80" cy="76" r="10" fill="#facc15"/>
+  <circle cx="77" cy="74" r="1.5" fill="#1e293b"/>
+  <circle cx="83" cy="74" r="1.5" fill="#1e293b"/>
+  <path d="M75 79c2 3 8 3 10 0" stroke="#1e293b" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+</svg>

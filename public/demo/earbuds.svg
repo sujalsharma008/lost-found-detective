@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Wireless Earbuds in Orange Case illustration">
+  <rect width="160" height="120" rx="14" fill="#fff7ed"/>
+  <rect x="46" y="30" width="68" height="60" rx="20" fill="#ea580c"/>
+  <line x1="46" y1="52" x2="114" y2="52" stroke="#9a3412" stroke-width="2"/>
+  <circle cx="80" cy="64" r="3" fill="#dcfce7"/>
+  <circle cx="118" cy="40" r="9" fill="none" stroke="#b45309" stroke-width="3.5"/>
+</svg>

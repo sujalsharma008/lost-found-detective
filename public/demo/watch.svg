@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Silver Digital Watch illustration">
+  <rect width="160" height="120" rx="14" fill="#f8fafc"/>
+  <rect x="66" y="14" width="28" height="92" rx="4" fill="#94a3b8"/>
+  <rect x="54" y="34" width="52" height="52" rx="10" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <rect x="62" y="44" width="36" height="24" rx="3" fill="#0f172a"/>
+  <text x="80" y="60" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="10">12:08</text>
+</svg>

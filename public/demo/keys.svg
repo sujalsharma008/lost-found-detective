@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Red Lanyard with Brass Keys illustration">
+  <rect width="160" height="120" rx="14" fill="#fef2f2"/>
+  <path d="M54 16 L80 54 L106 16" fill="none" stroke="#dc2626" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="80" cy="60" r="8" fill="none" stroke="#64748b" stroke-width="3"/>
+  <rect x="76" y="68" width="8" height="32" rx="2" fill="#d97706"/>
+  <rect x="84" y="84" width="6" height="4" fill="#d97706"/>
+  <rect x="84" y="92" width="6" height="4" fill="#d97706"/>
+</svg>
